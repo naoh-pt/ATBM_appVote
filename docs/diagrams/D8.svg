@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="495" viewBox="0 0 1120 495" role="img"><title>Vòng đời cuộc bầu chọn</title><desc>Thời gian lấy từ máy chủ. eid đã đóng không được mở lại.</desc>
+<rect x="0" y="0" width="1120" height="495" rx="0" fill="#ffffff" stroke="#ffffff" />
+<rect x="0" y="0" width="1120" height="87" rx="0" fill="#153f51" stroke="#153f51" />
+<text x="25" y="38" font-family="Arial, sans-serif" font-size="27" text-anchor="start" font-weight="bold" fill="white">D8   Vòng đời cuộc bầu chọn</text>
+<text x="25" y="68" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#dfedee">Thời gian lấy từ máy chủ. eid đã đóng không được mở lại.</text>
+<rect x="20" y="158" width="194" height="114" rx="9" fill="#eff6f6" stroke="#9db6bf" />
+<text x="34" y="185" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#183443">DRAFT</text>
+<text x="34" y="212" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Sửa ứng viên, giờ,</text>
+<text x="34" y="236" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">khóa và danh sách.</text>
+<line x1="214" y1="212" x2="240" y2="212" stroke="#547785" stroke-width="2" />
+<polygon points="240,212 229,207.5 229,216.5" fill="#547785"/>
+<rect x="242" y="158" width="194" height="114" rx="9" fill="#eff6f6" stroke="#9db6bf" />
+<text x="256" y="185" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#183443">READY</text>
+<text x="256" y="212" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">M đã đóng băng,</text>
+<text x="256" y="236" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">hai miền đã đối chiếu.</text>
+<line x1="436" y1="212" x2="462" y2="212" stroke="#547785" stroke-width="2" />
+<polygon points="462,212 451,207.5 451,216.5" fill="#547785"/>
+<rect x="464" y="158" width="194" height="114" rx="9" fill="#eff6f6" stroke="#9db6bf" />
+<text x="478" y="185" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#183443">OPEN</text>
+<text x="478" y="212" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Cấp và nộp mới chỉ</text>
+<text x="478" y="236" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">trong [start, end).</text>
+<line x1="658" y1="212" x2="684" y2="212" stroke="#547785" stroke-width="2" />
+<polygon points="684,212 673,207.5 673,216.5" fill="#547785"/>
+<rect x="686" y="158" width="194" height="114" rx="9" fill="#eff6f6" stroke="#9db6bf" />
+<text x="700" y="185" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#183443">CLOSED</text>
+<text x="700" y="212" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Chốt sổ, xuất G.</text>
+<text x="700" y="236" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Cho retry gói cũ.</text>
+<line x1="880" y1="212" x2="906" y2="212" stroke="#547785" stroke-width="2" />
+<polygon points="906,212 895,207.5 895,216.5" fill="#547785"/>
+<rect x="908" y="158" width="194" height="114" rx="9" fill="#eff6f6" stroke="#9db6bf" />
+<text x="922" y="185" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#183443">PUBLISHED</text>
+<text x="922" y="212" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Tổng đã ký duyệt,</text>
+<text x="922" y="236" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">chỉ đọc kết quả.</text>
+<rect x="22" y="318" width="526" height="122" rx="9" fill="#eff6f6" stroke="#9db6bf" />
+<text x="36" y="345" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#183443">Điều kiện vào CLOSED</text>
+<text x="36" y="372" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Đã đến end, quản trị đúng quyền, lấy cùng khóa hàng</text>
+<text x="36" y="396" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">với giao dịch nhận. Chưa đóng vẫn chặn nộp mới từ end.</text>
+<rect x="568" y="318" width="528" height="122" rx="9" fill="#eff6f6" stroke="#9db6bf" />
+<text x="582" y="345" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#183443">Điều kiện công bố</text>
+<text x="582" y="372" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Đối chiếu khóa, số hàng, băm snapshot và tổng.</text>
+<text x="582" y="396" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Sai lệch giữ CLOSED. Không có chuyển ngược.</text>
+</svg>

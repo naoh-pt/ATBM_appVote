@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="830" viewBox="0 0 1380 830" role="img"><title>Mô hình dữ liệu logic</title><desc>Đường nối biểu thị quan hệ trong miền. eid và m là ngữ cảnh công khai chung.</desc>
+<rect x="0" y="0" width="1380" height="830" rx="0" fill="#ffffff" stroke="#ffffff" />
+<rect x="0" y="0" width="1380" height="87" rx="0" fill="#153f51" stroke="#153f51" />
+<text x="25" y="38" font-family="Arial, sans-serif" font-size="27" text-anchor="start" font-weight="bold" fill="white">D9   Mô hình dữ liệu logic</text>
+<text x="25" y="68" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#dfedee">Đường nối biểu thị quan hệ trong miền. eid và m là ngữ cảnh công khai chung.</text>
+<rect x="15" y="105" width="806" height="704" rx="9" fill="#f7fafb" stroke="#aac2c9" />
+<rect x="841" y="105" width="523" height="704" rx="9" fill="#f7faf8" stroke="#afcdbf" />
+<text x="33" y="137" font-family="Arial, sans-serif" font-size="23" text-anchor="start" font-weight="bold" fill="#183443">DB danh tính và cấp quyền</text>
+<text x="859" y="137" font-family="Arial, sans-serif" font-size="23" text-anchor="start" font-weight="bold" fill="#183443">DB hòm và trạng thái cuộc</text>
+<rect x="35" y="173" width="350" height="122" rx="9" fill="#eff6f6" stroke="#9db6bf" />
+<text x="49" y="200" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#183443">Account • PK account</text>
+<text x="49" y="227" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">UNIQUE mã cử tri, passwordHash</text>
+<text x="49" y="251" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">trạng thái, vai trò</text>
+<text x="49" y="275" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">mã kích hoạt/duyệt có hạn, một lần</text>
+<rect x="449" y="173" width="351" height="122" rx="9" fill="#eff6f6" stroke="#9db6bf" />
+<text x="463" y="200" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#183443">Device • PK device</text>
+<text x="463" y="227" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">FK account, publicKey, revoked</text>
+<text x="463" y="251" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">một máy active cho mỗi account</text>
+<line x1="385" y1="226" x2="449" y2="226" stroke="#547785" stroke-width="2" />
+<polygon points="449,226 438,221.5 438,230.5" fill="#547785"/>
+<text x="395" y="213" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="normal" fill="#183443">1:n</text>
+<rect x="449" y="341" width="351" height="135" rx="9" fill="#eff6f6" stroke="#9db6bf" />
+<text x="463" y="368" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#183443">Session • PK family</text>
+<text x="463" y="395" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">FK device, băm access/refresh</text>
+<text x="463" y="419" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">hạn, thu hồi, lịch sử refresh</text>
+<text x="463" y="443" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Challenge • nonce, context, exp, used</text>
+<line x1="625" y1="295" x2="625" y2="341" stroke="#547785" stroke-width="2" />
+<polygon points="625,341 629.5,330 620.5,330" fill="#547785"/>
+<text x="633" y="322" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="normal" fill="#183443">1:n</text>
+<rect x="35" y="341" width="350" height="135" rx="9" fill="#eff6f6" stroke="#9db6bf" />
+<text x="49" y="368" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#183443">Eligibility</text>
+<text x="49" y="395" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">PK (account, eid), FK account</text>
+<text x="49" y="419" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">tư cách, trạng thái, người duyệt</text>
+<text x="49" y="443" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">khóa hàng khi cấp hoặc rút tư cách</text>
+<line x1="202" y1="295" x2="202" y2="341" stroke="#547785" stroke-width="2" />
+<polygon points="202,341 206.5,330 197.5,330" fill="#547785"/>
+<text x="210" y="322" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="normal" fill="#183443">1:n</text>
+<rect x="35" y="532" width="350" height="128" rx="9" fill="#eff6f6" stroke="#9db6bf" />
+<text x="49" y="559" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#183443">Issue • PK (account, eid)</text>
+<text x="49" y="586" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">FK → Eligibility, H(B), blindSig</text>
+<text x="49" y="610" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">tối đa một đáp ứng cho một suất</text>
+<text x="49" y="634" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">hạn cấp lấy từ M</text>
+<line x1="202" y1="476" x2="202" y2="532" stroke="#547785" stroke-width="2" />
+<polygon points="202,532 206.5,521 197.5,521" fill="#547785"/>
+<text x="210" y="511" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="normal" fill="#183443">1:0..1</text>
+<rect x="449" y="532" width="351" height="128" rx="9" fill="#eff6f6" stroke="#9db6bf" />
+<text x="463" y="559" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#183443">ElectionConfig / Audit</text>
+<text x="463" y="586" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">eid, m, start, end, ứng viên, khóa</text>
+<text x="463" y="610" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">quyết định quản trị và tác nhân</text>
+<text x="463" y="634" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">giữ riêng trong miền danh tính</text>
+<rect x="862" y="173" width="478" height="122" rx="9" fill="#eff6f6" stroke="#9db6bf" />
+<text x="876" y="200" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#183443">Election • PK eid</text>
+<text x="876" y="227" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">m, M đóng băng, thời gian và state</text>
+<text x="876" y="251" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">hàng khóa chung cho nhận/đóng cuộc</text>
+<rect x="862" y="341" width="478" height="135" rx="9" fill="#eff6f6" stroke="#9db6bf" />
+<text x="876" y="368" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#183443">Ballot • PK (eid, H(serial))</text>
+<text x="876" y="395" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">FK eid, G, H(G), UNIQUE receipt</text>
+<text x="876" y="419" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">mọi trường bắt buộc, một lần commit</text>
+<text x="876" y="443" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">không account, device, IP hoặc giờ từng phiếu</text>
+<line x1="1101" y1="295" x2="1101" y2="341" stroke="#547785" stroke-width="2" />
+<polygon points="1101,341 1105.5,330 1096.5,330" fill="#547785"/>
+<text x="1110" y="322" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="normal" fill="#183443">1:n</text>
+<rect x="862" y="532" width="478" height="128" rx="9" fill="#eff6f6" stroke="#9db6bf" />
+<text x="876" y="559" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#183443">Snapshot / Result</text>
+<text x="876" y="586" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">một bản chụp và một kết quả cho mỗi eid</text>
+<text x="876" y="610" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">N, băm bản chụp, số lỗi và tổng từng ứng viên</text>
+<text x="876" y="634" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">chỉ công khai sau khi đối chiếu biên bản</text>
+<line x1="1101" y1="476" x2="1101" y2="532" stroke="#547785" stroke-width="2" />
+<polygon points="1101,532 1105.5,521 1096.5,521" fill="#547785"/>
+<text x="1110" y="511" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="normal" fill="#183443">tập G khi đóng</text>
+<text x="39" y="733" font-family="Arial, sans-serif" font-size="18" text-anchor="start" font-weight="normal" fill="#183443">Thiết bị giữ gói chờ trong kho riêng mã hóa.</text>
+<text x="39" y="767" font-family="Arial, sans-serif" font-size="18" text-anchor="start" font-weight="normal" fill="#183443">Không có FK giữa danh tính và hàng Ballot.</text>
+<text x="866" y="733" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Bên kiểm ngoại tuyến nhận G và biên bản.</text>
+<text x="866" y="767" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Khóa giải mã nằm ngoài cả hai DB.</text>
+</svg>

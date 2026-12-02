@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="800" viewBox="0 0 1150 800" role="img"><title>Quyết định trên hành trình bỏ phiếu</title><desc>Đọc từ trên xuống. Mỗi nhánh bên phải cho biết trạng thái người dùng sẽ thấy.</desc>
+<rect x="0" y="0" width="1150" height="800" rx="0" fill="#ffffff" stroke="#ffffff" />
+<rect x="0" y="0" width="1150" height="87" rx="0" fill="#153f51" stroke="#153f51" />
+<text x="25" y="38" font-family="Arial, sans-serif" font-size="27" text-anchor="start" font-weight="bold" fill="white">D3   Quyết định trên hành trình bỏ phiếu</text>
+<text x="25" y="68" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#dfedee">Đọc từ trên xuống. Mỗi nhánh bên phải cho biết trạng thái người dùng sẽ thấy.</text>
+<rect x="32" y="105" width="445" height="54" rx="9" fill="#edf6f5" stroke="#9db6bf" />
+<text x="48" y="139" font-family="Arial, sans-serif" font-size="19" text-anchor="start" font-weight="bold" fill="#183443">Xác thực thiết bị thành công?</text>
+<line x1="477" y1="132" x2="543" y2="132" stroke="#547785" stroke-width="2" />
+<polygon points="543,132 532,127.5 532,136.5" fill="#547785"/>
+<text x="554" y="139" font-family="Arial, sans-serif" font-size="18" text-anchor="start" font-weight="normal" fill="#183443">Hủy, sai hoặc hết challenge → xác thực lại.</text>
+<line x1="251" y1="160" x2="251" y2="186" stroke="#547785" stroke-width="2" />
+<polygon points="251,186 255.5,175 246.5,175" fill="#547785"/>
+<rect x="32" y="187" width="445" height="54" rx="9" fill="#edf6f5" stroke="#9db6bf" />
+<text x="48" y="221" font-family="Arial, sans-serif" font-size="19" text-anchor="start" font-weight="bold" fill="#183443">Đủ tư cách và còn giờ cấp?</text>
+<line x1="477" y1="214" x2="543" y2="214" stroke="#547785" stroke-width="2" />
+<polygon points="543,214 532,209.5 532,218.5" fill="#547785"/>
+<text x="554" y="221" font-family="Arial, sans-serif" font-size="18" text-anchor="start" font-weight="normal" fill="#183443">Không đủ / đã đóng → dừng, không ký.</text>
+<line x1="251" y1="242" x2="251" y2="268" stroke="#547785" stroke-width="2" />
+<polygon points="251,268 255.5,257 246.5,257" fill="#547785"/>
+<rect x="32" y="269" width="445" height="54" rx="9" fill="#edf6f5" stroke="#9db6bf" />
+<text x="48" y="303" font-family="Arial, sans-serif" font-size="19" text-anchor="start" font-weight="bold" fill="#183443">Cùng yêu cầu mù nếu đã cấp?</text>
+<line x1="477" y1="296" x2="543" y2="296" stroke="#547785" stroke-width="2" />
+<polygon points="543,296 532,291.5 532,300.5" fill="#547785"/>
+<text x="554" y="303" font-family="Arial, sans-serif" font-size="18" text-anchor="start" font-weight="normal" fill="#183443">Khác B → đã cấp cho yêu cầu khác.</text>
+<line x1="251" y1="324" x2="251" y2="350" stroke="#547785" stroke-width="2" />
+<polygon points="251,350 255.5,339 246.5,339" fill="#547785"/>
+<rect x="32" y="351" width="445" height="54" rx="9" fill="#edf6f5" stroke="#9db6bf" />
+<text x="48" y="385" font-family="Arial, sans-serif" font-size="19" text-anchor="start" font-weight="bold" fill="#183443">Đã có chữ ký mù và tạo G?</text>
+<line x1="477" y1="378" x2="543" y2="378" stroke="#547785" stroke-width="2" />
+<polygon points="543,378 532,373.5 532,382.5" fill="#547785"/>
+<text x="554" y="385" font-family="Arial, sans-serif" font-size="18" text-anchor="start" font-weight="normal" fill="#183443">Mất mạng → xin lại với B đã lưu.</text>
+<line x1="251" y1="406" x2="251" y2="432" stroke="#547785" stroke-width="2" />
+<polygon points="251,432 255.5,421 246.5,421" fill="#547785"/>
+<rect x="32" y="433" width="445" height="54" rx="9" fill="#edf6f5" stroke="#9db6bf" />
+<text x="48" y="467" font-family="Arial, sans-serif" font-size="19" text-anchor="start" font-weight="bold" fill="#183443">Hòm xác minh chữ ký, H(E)?</text>
+<line x1="477" y1="460" x2="543" y2="460" stroke="#547785" stroke-width="2" />
+<polygon points="543,460 532,455.5 532,464.5" fill="#547785"/>
+<text x="554" y="467" font-family="Arial, sans-serif" font-size="18" text-anchor="start" font-weight="normal" fill="#183443">Sai quyền hoặc phong bì → từ chối.</text>
+<line x1="251" y1="488" x2="251" y2="514" stroke="#547785" stroke-width="2" />
+<polygon points="251,514 255.5,503 246.5,503" fill="#547785"/>
+<rect x="32" y="515" width="445" height="54" rx="9" fill="#edf6f5" stroke="#9db6bf" />
+<text x="48" y="549" font-family="Arial, sans-serif" font-size="19" text-anchor="start" font-weight="bold" fill="#183443">Đã tiêu serial?</text>
+<line x1="477" y1="542" x2="543" y2="542" stroke="#547785" stroke-width="2" />
+<polygon points="543,542 532,537.5 532,546.5" fill="#547785"/>
+<text x="554" y="549" font-family="Arial, sans-serif" font-size="18" text-anchor="start" font-weight="normal" fill="#183443">Cùng G → biên nhận cũ. Khác G → từ chối.</text>
+<line x1="251" y1="570" x2="251" y2="596" stroke="#547785" stroke-width="2" />
+<polygon points="251,596 255.5,585 246.5,585" fill="#547785"/>
+<rect x="32" y="597" width="445" height="54" rx="9" fill="#edf6f5" stroke="#9db6bf" />
+<text x="48" y="631" font-family="Arial, sans-serif" font-size="19" text-anchor="start" font-weight="bold" fill="#183443">OPEN và còn giờ nộp?</text>
+<line x1="477" y1="624" x2="543" y2="624" stroke="#547785" stroke-width="2" />
+<polygon points="543,624 532,619.5 532,628.5" fill="#547785"/>
+<text x="554" y="631" font-family="Arial, sans-serif" font-size="18" text-anchor="start" font-weight="normal" fill="#183443">Quyền hết hạn / cuộc đóng → từ chối mới.</text>
+<line x1="251" y1="652" x2="251" y2="678" stroke="#547785" stroke-width="2" />
+<polygon points="251,678 255.5,667 246.5,667" fill="#547785"/>
+<rect x="32" y="679" width="445" height="54" rx="9" fill="#cee9df" stroke="#9db6bf" />
+<text x="48" y="713" font-family="Arial, sans-serif" font-size="19" text-anchor="start" font-weight="bold" fill="#183443">Commit phiếu và nhận đáp ứng?</text>
+<line x1="477" y1="706" x2="543" y2="706" stroke="#547785" stroke-width="2" />
+<polygon points="543,706 532,701.5 532,710.5" fill="#547785"/>
+<text x="554" y="713" font-family="Arial, sans-serif" font-size="18" text-anchor="start" font-weight="normal" fill="#183443">Mất phản hồi → chưa rõ, gửi lại đúng G.</text>
+<text x="32" y="785" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Đường tiếp tục ở bước “Đã tiêu serial?” chỉ áp dụng khi serial chưa xuất hiện.</text>
+</svg>

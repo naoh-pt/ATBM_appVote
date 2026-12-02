@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="912" viewBox="0 0 1440 912" role="img"><title>Kiểm tư cách và cấp quyền ẩn danh</title><desc>B là thông điệp mù. Chỉ thiết bị có bí mật để bỏ mù và có phong bì E.</desc>
+<rect x="0" y="0" width="1440" height="912" rx="0" fill="#ffffff" stroke="#ffffff" />
+<rect x="0" y="0" width="1440" height="87" rx="0" fill="#153f51" stroke="#153f51" />
+<text x="25" y="38" font-family="Arial, sans-serif" font-size="27" text-anchor="start" font-weight="bold" fill="white">D5   Kiểm tư cách và cấp quyền ẩn danh</text>
+<text x="25" y="68" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#dfedee">B là thông điệp mù. Chỉ thiết bị có bí mật để bỏ mù và có phong bì E.</text>
+<rect x="644" y="104" width="182" height="44" rx="9" fill="#e8f3f2" stroke="#9db6bf" />
+<text x="735" y="132" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#183443">Android</text>
+<line x1="735" y1="149" x2="735" y2="894" stroke="#547785" stroke-width="2" stroke-dasharray="6 5" />
+<rect x="839" y="104" width="182" height="44" rx="9" fill="#e8f3f2" stroke="#9db6bf" />
+<text x="930" y="132" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#183443">Miền cấp</text>
+<line x1="930" y1="149" x2="930" y2="894" stroke="#547785" stroke-width="2" stroke-dasharray="6 5" />
+<rect x="1034" y="104" width="182" height="44" rx="9" fill="#e8f3f2" stroke="#9db6bf" />
+<text x="1125" y="132" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#183443">DB danh tính</text>
+<line x1="1125" y1="149" x2="1125" y2="894" stroke="#547785" stroke-width="2" stroke-dasharray="6 5" />
+<rect x="1229" y="104" width="182" height="44" rx="9" fill="#e8f3f2" stroke="#9db6bf" />
+<text x="1320" y="132" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#183443">Khóa ký mù</text>
+<line x1="1320" y1="149" x2="1320" y2="894" stroke="#547785" stroke-width="2" stroke-dasharray="6 5" />
+<text x="28" y="186" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">01</text>
+<text x="69" y="186" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Xác nhận lựa chọn, mã hóa E, tạo T và làm mù.</text>
+<line x1="735" y1="173" x2="773" y2="173" stroke="#547785" stroke-width="2" />
+<line x1="773" y1="173" x2="773" y2="189" stroke="#547785" stroke-width="2" />
+<line x1="773" y1="189" x2="735" y2="189" stroke="#547785" stroke-width="2" />
+<polygon points="735,189 746,193.5 746,184.5" fill="#547785"/>
+<text x="28" y="247" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">02</text>
+<text x="69" y="247" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Ghi bền E, prepared, B và bí mật trước khi gửi.</text>
+<line x1="735" y1="234" x2="773" y2="234" stroke="#547785" stroke-width="2" />
+<line x1="773" y1="234" x2="773" y2="250" stroke="#547785" stroke-width="2" />
+<line x1="773" y1="250" x2="735" y2="250" stroke="#547785" stroke-width="2" />
+<polygon points="735,250 746,254.5 746,245.5" fill="#547785"/>
+<text x="28" y="308" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">03</text>
+<text x="69" y="308" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Phiên + xin challenge cho eid, m, H(B).</text>
+<line x1="735" y1="302" x2="930" y2="302" stroke="#547785" stroke-width="2" />
+<polygon points="930,302 919,297.5 919,306.5" fill="#547785"/>
+<text x="28" y="369" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">04</text>
+<text x="69" y="369" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Challenge thao tác cấp, hạn 90 giây.</text>
+<line x1="930" y1="363" x2="735" y2="363" stroke="#547785" stroke-width="2" />
+<polygon points="735,363 746,367.5 746,358.5" fill="#547785"/>
+<text x="28" y="430" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">05</text>
+<text x="69" y="430" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">B + chữ ký thiết bị cho challenge, dùng sinh trắc.</text>
+<line x1="735" y1="424" x2="930" y2="424" stroke="#547785" stroke-width="2" />
+<polygon points="930,424 919,419.5 919,428.5" fill="#547785"/>
+<text x="28" y="491" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">06</text>
+<text x="69" y="491" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Kiểm phiên, tư cách, giờ và khóa suất (account,eid).</text>
+<line x1="930" y1="485" x2="1125" y2="485" stroke="#547785" stroke-width="2" />
+<polygon points="1125,485 1114,480.5 1114,489.5" fill="#547785"/>
+<text x="28" y="552" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">07</text>
+<text x="69" y="552" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Suất trống → BlindSign(B) với khóa riêng của eid.</text>
+<line x1="930" y1="546" x2="1320" y2="546" stroke="#547785" stroke-width="2" />
+<polygon points="1320,546 1309,541.5 1309,550.5" fill="#547785"/>
+<text x="28" y="613" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">08</text>
+<text x="69" y="613" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Ghi H(B) + đáp ứng, tiêu nonce, commit.</text>
+<line x1="930" y1="607" x2="1125" y2="607" stroke="#547785" stroke-width="2" />
+<polygon points="1125,607 1114,602.5 1114,611.5" fill="#547785"/>
+<text x="28" y="674" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">09</text>
+<text x="69" y="674" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Trả chữ ký mù. B khác sau cấp hoặc hết hạn → từ chối.</text>
+<line x1="930" y1="668" x2="735" y2="668" stroke="#547785" stroke-width="2" />
+<polygon points="735,668 746,672.5 746,663.5" fill="#547785"/>
+<text x="28" y="735" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">10</text>
+<text x="69" y="735" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Mất phản hồi → challenge mới, gửi lại cùng B.</text>
+<line x1="735" y1="729" x2="930" y2="729" stroke="#547785" stroke-width="2" />
+<polygon points="930,729 919,724.5 919,733.5" fill="#547785"/>
+<text x="28" y="796" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">11</text>
+<text x="69" y="796" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Nếu còn đủ điều kiện → trả đúng đáp ứng đã lưu.</text>
+<line x1="930" y1="790" x2="735" y2="790" stroke="#547785" stroke-width="2" />
+<polygon points="735,790 746,794.5 746,785.5" fill="#547785"/>
+<text x="28" y="857" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">12</text>
+<text x="69" y="857" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Finalize và Verify trên prepared, thay bản chờ bằng G.</text>
+<line x1="735" y1="844" x2="773" y2="844" stroke="#547785" stroke-width="2" />
+<line x1="773" y1="844" x2="773" y2="860" stroke="#547785" stroke-width="2" />
+<line x1="773" y1="860" x2="735" y2="860" stroke="#547785" stroke-width="2" />
+<polygon points="735,860 746,864.5 746,855.5" fill="#547785"/>
+</svg>

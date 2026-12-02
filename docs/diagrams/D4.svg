@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="851" viewBox="0 0 1440 851" role="img"><title>Liên kết máy và đăng nhập</title><desc>Mã duyệt gắn với tài khoản. Mỗi bằng chứng ký có mục đích, nonce và hạn riêng.</desc>
+<rect x="0" y="0" width="1440" height="851" rx="0" fill="#ffffff" stroke="#ffffff" />
+<rect x="0" y="0" width="1440" height="87" rx="0" fill="#153f51" stroke="#153f51" />
+<text x="25" y="38" font-family="Arial, sans-serif" font-size="27" text-anchor="start" font-weight="bold" fill="white">D4   Liên kết máy và đăng nhập</text>
+<text x="25" y="68" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#dfedee">Mã duyệt gắn với tài khoản. Mỗi bằng chứng ký có mục đích, nonce và hạn riêng.</text>
+<rect x="644" y="104" width="182" height="44" rx="9" fill="#e8f3f2" stroke="#9db6bf" />
+<text x="735" y="132" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#183443">Cán bộ</text>
+<line x1="735" y1="149" x2="735" y2="833" stroke="#547785" stroke-width="2" stroke-dasharray="6 5" />
+<rect x="839" y="104" width="182" height="44" rx="9" fill="#e8f3f2" stroke="#9db6bf" />
+<text x="930" y="132" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#183443">Android</text>
+<line x1="930" y1="149" x2="930" y2="833" stroke="#547785" stroke-width="2" stroke-dasharray="6 5" />
+<rect x="1034" y="104" width="182" height="44" rx="9" fill="#e8f3f2" stroke="#9db6bf" />
+<text x="1125" y="132" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#183443">Danh tính</text>
+<line x1="1125" y1="149" x2="1125" y2="833" stroke="#547785" stroke-width="2" stroke-dasharray="6 5" />
+<rect x="1229" y="104" width="182" height="44" rx="9" fill="#e8f3f2" stroke="#9db6bf" />
+<text x="1320" y="132" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#183443">DB danh tính</text>
+<line x1="1320" y1="149" x2="1320" y2="833" stroke="#547785" stroke-width="2" stroke-dasharray="6 5" />
+<text x="28" y="186" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">01</text>
+<text x="69" y="186" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Đối chiếu trực tiếp, duyệt mã liên kết một lần.</text>
+<line x1="735" y1="180" x2="1125" y2="180" stroke="#547785" stroke-width="2" />
+<polygon points="1125,180 1114,175.5 1114,184.5" fill="#547785"/>
+<text x="28" y="247" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">02</text>
+<text x="69" y="247" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Mật khẩu, mã duyệt và dấu băm khóa công khai mới.</text>
+<line x1="930" y1="241" x2="1125" y2="241" stroke="#547785" stroke-width="2" />
+<polygon points="1125,241 1114,236.5 1114,245.5" fill="#547785"/>
+<text x="28" y="308" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">03</text>
+<text x="69" y="308" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Challenge liên kết • account, keyHash, nonce, exp.</text>
+<line x1="1125" y1="302" x2="930" y2="302" stroke="#547785" stroke-width="2" />
+<polygon points="930,302 941,306.5 941,297.5" fill="#547785"/>
+<text x="28" y="369" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">04</text>
+<text x="69" y="369" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">BiometricPrompt → ký • gửi publicKey, chữ ký và mã.</text>
+<line x1="930" y1="363" x2="1125" y2="363" stroke="#547785" stroke-width="2" />
+<polygon points="1125,363 1114,358.5 1114,367.5" fill="#547785"/>
+<text x="28" y="430" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">05</text>
+<text x="69" y="430" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Kiểm chữ ký, tiêu mã/nonce, thay máy và thu hồi phiên cũ.</text>
+<line x1="1125" y1="424" x2="1320" y2="424" stroke="#547785" stroke-width="2" />
+<polygon points="1320,424 1309,419.5 1309,428.5" fill="#547785"/>
+<text x="28" y="491" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">06</text>
+<text x="69" y="491" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Commit hoặc rollback toàn bộ. Lỗi không kích hoạt máy.</text>
+<line x1="1320" y1="485" x2="1125" y2="485" stroke="#547785" stroke-width="2" />
+<polygon points="1125,485 1136,489.5 1136,480.5" fill="#547785"/>
+<text x="28" y="552" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">07</text>
+<text x="69" y="552" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Đăng nhập bằng mật khẩu và mã máy đã liên kết.</text>
+<line x1="930" y1="546" x2="1125" y2="546" stroke="#547785" stroke-width="2" />
+<polygon points="1125,546 1114,541.5 1114,550.5" fill="#547785"/>
+<text x="28" y="613" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">08</text>
+<text x="69" y="613" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Challenge mới, purpose đăng nhập. Hủy prompt thì dừng.</text>
+<line x1="1125" y1="607" x2="930" y2="607" stroke="#547785" stroke-width="2" />
+<polygon points="930,607 941,611.5 941,602.5" fill="#547785"/>
+<text x="28" y="674" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">09</text>
+<text x="69" y="674" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Ký challenge bằng khóa thiết bị với sinh trắc mạnh.</text>
+<line x1="930" y1="668" x2="1125" y2="668" stroke="#547785" stroke-width="2" />
+<polygon points="1125,668 1114,663.5 1114,672.5" fill="#547785"/>
+<text x="28" y="735" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">10</text>
+<text x="69" y="735" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Kiểm máy, chữ ký, hạn. Tiêu nonce và tạo phiên.</text>
+<line x1="1125" y1="729" x2="1320" y2="729" stroke="#547785" stroke-width="2" />
+<polygon points="1320,729 1309,724.5 1309,733.5" fill="#547785"/>
+<text x="28" y="796" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">11</text>
+<text x="69" y="796" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Sau commit trả access/refresh. Sai hoặc replay → từ chối.</text>
+<line x1="1125" y1="790" x2="930" y2="790" stroke="#547785" stroke-width="2" />
+<polygon points="930,790 941,794.5 941,785.5" fill="#547785"/>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="675" viewBox="0 0 1260 675" role="img"><title>Kiến trúc và ranh giới tin cậy</title><desc>Mỗi khung là một miền có quyền đọc riêng. Hai kết nối từ Android dùng hai cấu hình HTTP riêng.</desc>
+<rect x="0" y="0" width="1260" height="675" rx="0" fill="#ffffff" stroke="#ffffff" />
+<rect x="0" y="0" width="1260" height="87" rx="0" fill="#153f51" stroke="#153f51" />
+<text x="25" y="38" font-family="Arial, sans-serif" font-size="27" text-anchor="start" font-weight="bold" fill="white">D2   Kiến trúc và ranh giới tin cậy</text>
+<text x="25" y="68" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#dfedee">Mỗi khung là một miền có quyền đọc riêng. Hai kết nối từ Android dùng hai cấu hình HTTP riêng.</text>
+<rect x="24" y="236" width="292" height="181" rx="9" fill="#eff6f6" stroke="#9db6bf" />
+<text x="38" y="263" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#183443">Android / Keystore</text>
+<text x="38" y="290" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Khóa ký MFA và khóa lưu trữ</text>
+<text x="38" y="314" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Lựa chọn, mã hóa và làm mù</text>
+<text x="38" y="338" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Lưu gói chờ đã mã hóa</text>
+<text x="38" y="362" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Kiểm cấu hình M qua HTTPS</text>
+<rect x="670" y="104" width="565" height="140" rx="9" fill="#eff6f6" stroke="#9db6bf" />
+<text x="684" y="131" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#183443">Miền danh tính và cấp quyền</text>
+<text x="684" y="158" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Cán bộ + API + DB danh tính + khóa ký mù theo cuộc</text>
+<text x="684" y="182" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Kiểm phiên, thiết bị, tư cách. Khóa hàng và ký B.</text>
+<text x="684" y="206" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Log quản trị và sao lưu riêng.</text>
+<rect x="670" y="281" width="565" height="143" rx="9" fill="#eff6f6" stroke="#9db6bf" />
+<text x="684" y="308" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#183443">Miền hòm phiếu</text>
+<text x="684" y="335" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Ingress riêng + API + DB hòm. Chỉ có khóa công khai.</text>
+<text x="684" y="359" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Kiểm chữ ký, H(E), thời hạn. Commit G và biên nhận.</text>
+<text x="684" y="383" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Không lưu header định danh, IP hay trace từng phiếu.</text>
+<rect x="670" y="502" width="565" height="135" rx="9" fill="#eff6f6" stroke="#9db6bf" />
+<text x="684" y="529" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#183443">Miền kiểm phiếu ngoại tuyến</text>
+<text x="684" y="556" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Giữ khóa riêng OAEP. Đối chiếu biên bản và bản chụp.</text>
+<text x="684" y="580" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Mở khóa dữ liệu, kiểm tag, ứng viên và các tổng.</text>
+<text x="684" y="604" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Trả biên bản kết quả cho quản trị công bố.</text>
+<line x1="316" y1="259" x2="380" y2="172" stroke="#547785" stroke-width="2" />
+<line x1="380" y1="172" x2="670" y2="172" stroke="#547785" stroke-width="2" />
+<polygon points="670,172 659,167.5 659,176.5" fill="#547785"/>
+<text x="394" y="138" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="normal" fill="#183443">TLS • phiên + chữ ký thiết bị</text>
+<text x="394" y="160" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="normal" fill="#183443">B đi / chữ ký mù về</text>
+<line x1="316" y1="356" x2="670" y2="356" stroke="#547785" stroke-width="2" />
+<polygon points="670,356 659,351.5 659,360.5" fill="#547785"/>
+<text x="330" y="327" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">TLS • G đi / biên nhận về</text>
+<line x1="955" y1="424" x2="955" y2="501" stroke="#547785" stroke-width="2" />
+<polygon points="955,501 959.5,490 950.5,490" fill="#547785"/>
+<text x="968" y="468" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="normal" fill="#183443">Bản chụp G + biên bản sau đóng</text>
+<rect x="24" y="494" width="596" height="141" rx="9" fill="#eff6f6" stroke="#9db6bf" />
+<text x="38" y="521" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#183443">Quản trị / cấu hình công khai M</text>
+<text x="38" y="548" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Đối chiếu hai khóa công khai với người vận hành.</text>
+<text x="38" y="572" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Phân phối cùng M cho cả hai miền và Android.</text>
+<text x="38" y="596" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Cổng điều khiển có xác thực tách khỏi POST /ballots.</text>
+</svg>

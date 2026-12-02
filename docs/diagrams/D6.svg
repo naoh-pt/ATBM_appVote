@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1390" height="790" viewBox="0 0 1390 790" role="img"><title>Nộp phiếu, tiêu quyền và gửi lại</title><desc>Kết nối chỉ mang G. Dòng nhận mới chỉ chạy khi chưa có dấu tiêu serial.</desc>
+<rect x="0" y="0" width="1390" height="790" rx="0" fill="#ffffff" stroke="#ffffff" />
+<rect x="0" y="0" width="1390" height="87" rx="0" fill="#153f51" stroke="#153f51" />
+<text x="25" y="38" font-family="Arial, sans-serif" font-size="27" text-anchor="start" font-weight="bold" fill="white">D6   Nộp phiếu, tiêu quyền và gửi lại</text>
+<text x="25" y="68" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#dfedee">Kết nối chỉ mang G. Dòng nhận mới chỉ chạy khi chưa có dấu tiêu serial.</text>
+<rect x="644" y="104" width="182" height="44" rx="9" fill="#e8f3f2" stroke="#9db6bf" />
+<text x="735" y="132" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#183443">Android</text>
+<line x1="735" y1="149" x2="735" y2="772" stroke="#547785" stroke-width="2" stroke-dasharray="6 5" />
+<rect x="839" y="104" width="182" height="44" rx="9" fill="#e8f3f2" stroke="#9db6bf" />
+<text x="930" y="132" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#183443">Hòm phiếu</text>
+<line x1="930" y1="149" x2="930" y2="772" stroke="#547785" stroke-width="2" stroke-dasharray="6 5" />
+<rect x="1034" y="104" width="182" height="44" rx="9" fill="#e8f3f2" stroke="#9db6bf" />
+<text x="1125" y="132" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#183443">DB hòm</text>
+<line x1="1125" y1="149" x2="1125" y2="772" stroke="#547785" stroke-width="2" stroke-dasharray="6 5" />
+<text x="28" y="186" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">01</text>
+<text x="69" y="186" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">POST /ballots • G = [prepared, sig, E].</text>
+<line x1="735" y1="180" x2="930" y2="180" stroke="#547785" stroke-width="2" />
+<polygon points="930,180 919,175.5 919,184.5" fill="#547785"/>
+<text x="28" y="247" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">02</text>
+<text x="69" y="247" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Kiểm M, chữ ký trên prepared, T và H(E).</text>
+<line x1="930" y1="234" x2="968" y2="234" stroke="#547785" stroke-width="2" />
+<line x1="968" y1="234" x2="968" y2="250" stroke="#547785" stroke-width="2" />
+<line x1="968" y1="250" x2="930" y2="250" stroke="#547785" stroke-width="2" />
+<polygon points="930,250 941,254.5 941,245.5" fill="#547785"/>
+<text x="28" y="308" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">03</text>
+<text x="69" y="308" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Khóa hàng cuộc, tra (eid, H(serial)).</text>
+<line x1="930" y1="302" x2="1125" y2="302" stroke="#547785" stroke-width="2" />
+<polygon points="1125,302 1114,297.5 1114,306.5" fill="#547785"/>
+<text x="28" y="369" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">04</text>
+<text x="69" y="369" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Đã có → so H(G), trả receipt cũ hoặc báo xung đột.</text>
+<line x1="1125" y1="363" x2="930" y2="363" stroke="#547785" stroke-width="2" />
+<polygon points="930,363 941,367.5 941,358.5" fill="#547785"/>
+<text x="28" y="430" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">05</text>
+<text x="69" y="430" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Chưa có → kiểm OPEN và giờ DB sau khi lấy khóa.</text>
+<line x1="930" y1="424" x2="1125" y2="424" stroke="#547785" stroke-width="2" />
+<polygon points="1125,424 1114,419.5 1114,428.5" fill="#547785"/>
+<text x="28" y="491" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">06</text>
+<text x="69" y="491" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Ghi G, dấu tiêu, H(G), receipt trong một hàng.</text>
+<line x1="930" y1="485" x2="1125" y2="485" stroke="#547785" stroke-width="2" />
+<polygon points="1125,485 1114,480.5 1114,489.5" fill="#547785"/>
+<text x="28" y="552" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">07</text>
+<text x="69" y="552" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Commit. Lỗi trước commit → rollback, chưa tiêu.</text>
+<line x1="1125" y1="546" x2="930" y2="546" stroke="#547785" stroke-width="2" />
+<polygon points="930,546 941,550.5 941,541.5" fill="#547785"/>
+<text x="28" y="613" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">08</text>
+<text x="69" y="613" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">201 + receipt. Mất phản hồi → trạng thái chưa rõ.</text>
+<line x1="930" y1="607" x2="735" y2="607" stroke="#547785" stroke-width="2" />
+<polygon points="735,607 746,611.5 746,602.5" fill="#547785"/>
+<text x="28" y="674" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">09</text>
+<text x="69" y="674" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Gửi lại nguyên G, kể cả sau khi đóng.</text>
+<line x1="735" y1="668" x2="930" y2="668" stroke="#547785" stroke-width="2" />
+<polygon points="930,668 919,663.5 919,672.5" fill="#547785"/>
+<text x="28" y="735" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">10</text>
+<text x="69" y="735" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">G đã commit và còn lưu → 200 + đúng receipt cũ.</text>
+<line x1="930" y1="729" x2="735" y2="729" stroke="#547785" stroke-width="2" />
+<polygon points="735,729 746,733.5 746,724.5" fill="#547785"/>
+</svg>

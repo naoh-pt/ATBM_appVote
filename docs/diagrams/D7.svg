@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="729" viewBox="0 0 1440 729" role="img"><title>Đóng cuộc và kiểm phiếu</title><desc>Cổng điều khiển tách khỏi cổng nộp ẩn danh. Hòm không có khóa riêng OAEP.</desc>
+<rect x="0" y="0" width="1440" height="729" rx="0" fill="#ffffff" stroke="#ffffff" />
+<rect x="0" y="0" width="1440" height="87" rx="0" fill="#153f51" stroke="#153f51" />
+<text x="25" y="38" font-family="Arial, sans-serif" font-size="27" text-anchor="start" font-weight="bold" fill="white">D7   Đóng cuộc và kiểm phiếu</text>
+<text x="25" y="68" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#dfedee">Cổng điều khiển tách khỏi cổng nộp ẩn danh. Hòm không có khóa riêng OAEP.</text>
+<rect x="644" y="104" width="182" height="44" rx="9" fill="#e8f3f2" stroke="#9db6bf" />
+<text x="735" y="132" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#183443">Quản trị</text>
+<line x1="735" y1="149" x2="735" y2="711" stroke="#547785" stroke-width="2" stroke-dasharray="6 5" />
+<rect x="839" y="104" width="182" height="44" rx="9" fill="#e8f3f2" stroke="#9db6bf" />
+<text x="930" y="132" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#183443">Hòm phiếu</text>
+<line x1="930" y1="149" x2="930" y2="711" stroke="#547785" stroke-width="2" stroke-dasharray="6 5" />
+<rect x="1034" y="104" width="182" height="44" rx="9" fill="#e8f3f2" stroke="#9db6bf" />
+<text x="1125" y="132" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#183443">Người kiểm</text>
+<line x1="1125" y1="149" x2="1125" y2="711" stroke="#547785" stroke-width="2" stroke-dasharray="6 5" />
+<rect x="1229" y="104" width="182" height="44" rx="9" fill="#e8f3f2" stroke="#9db6bf" />
+<text x="1320" y="132" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#183443">Công chúng</text>
+<line x1="1320" y1="149" x2="1320" y2="711" stroke="#547785" stroke-width="2" stroke-dasharray="6 5" />
+<text x="28" y="186" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">01</text>
+<text x="69" y="186" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Yêu cầu đóng qua cổng quản trị có MFA.</text>
+<line x1="735" y1="180" x2="930" y2="180" stroke="#547785" stroke-width="2" />
+<polygon points="930,180 919,175.5 919,184.5" fill="#547785"/>
+<text x="28" y="247" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">02</text>
+<text x="69" y="247" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Kiểm giờ ≥ end, khóa hàng, đợi lần ghi đang xử lý.</text>
+<line x1="930" y1="234" x2="968" y2="234" stroke="#547785" stroke-width="2" />
+<line x1="968" y1="234" x2="968" y2="250" stroke="#547785" stroke-width="2" />
+<line x1="968" y1="250" x2="930" y2="250" stroke="#547785" stroke-width="2" />
+<polygon points="930,250 941,254.5 941,245.5" fill="#547785"/>
+<text x="28" y="308" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">03</text>
+<text x="69" y="308" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Commit CLOSED, cố định danh sách G và xuất bản chụp.</text>
+<line x1="930" y1="295" x2="968" y2="295" stroke="#547785" stroke-width="2" />
+<line x1="968" y1="295" x2="968" y2="311" stroke="#547785" stroke-width="2" />
+<line x1="968" y1="311" x2="930" y2="311" stroke="#547785" stroke-width="2" />
+<polygon points="930,311 941,315.5 941,306.5" fill="#547785"/>
+<text x="28" y="369" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">04</text>
+<text x="69" y="369" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Bàn giao bản chụp, đối chiếu N và dấu băm độc lập.</text>
+<line x1="930" y1="363" x2="1125" y2="363" stroke="#547785" stroke-width="2" />
+<polygon points="1125,363 1114,358.5 1114,367.5" fill="#547785"/>
+<text x="28" y="430" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">05</text>
+<text x="69" y="430" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">So biên bản, kiểm khóa, chữ ký, H(E) và serial.</text>
+<line x1="1125" y1="417" x2="1163" y2="417" stroke="#547785" stroke-width="2" />
+<line x1="1163" y1="417" x2="1163" y2="433" stroke="#547785" stroke-width="2" />
+<line x1="1163" y1="433" x2="1125" y2="433" stroke="#547785" stroke-width="2" />
+<polygon points="1125,433 1136,437.5 1136,428.5" fill="#547785"/>
+<text x="28" y="491" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">06</text>
+<text x="69" y="491" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Mở DEK ngoại tuyến, kiểm GCM tag rồi mới đọc lựa chọn.</text>
+<line x1="1125" y1="478" x2="1163" y2="478" stroke="#547785" stroke-width="2" />
+<line x1="1163" y1="478" x2="1163" y2="494" stroke="#547785" stroke-width="2" />
+<line x1="1163" y1="494" x2="1125" y2="494" stroke="#547785" stroke-width="2" />
+<polygon points="1125,494 1136,498.5 1136,489.5" fill="#547785"/>
+<text x="28" y="552" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">07</text>
+<text x="69" y="552" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Đếm hợp lệ và không hợp lệ. Sai sổ/băm → dừng.</text>
+<line x1="1125" y1="539" x2="1163" y2="539" stroke="#547785" stroke-width="2" />
+<line x1="1163" y1="539" x2="1163" y2="555" stroke="#547785" stroke-width="2" />
+<line x1="1163" y1="555" x2="1125" y2="555" stroke="#547785" stroke-width="2" />
+<polygon points="1125,555 1136,559.5 1136,550.5" fill="#547785"/>
+<text x="28" y="613" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">08</text>
+<text x="69" y="613" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Biên bản kết quả gắn đúng eid, M và băm bản chụp.</text>
+<line x1="1125" y1="607" x2="735" y2="607" stroke="#547785" stroke-width="2" />
+<polygon points="735,607 746,611.5 746,602.5" fill="#547785"/>
+<text x="28" y="674" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#397666">09</text>
+<text x="69" y="674" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Duyệt đối soát, PUBLISHED → công bố các tổng.</text>
+<line x1="735" y1="668" x2="1320" y2="668" stroke="#547785" stroke-width="2" />
+<polygon points="1320,668 1309,663.5 1309,672.5" fill="#547785"/>
+</svg>

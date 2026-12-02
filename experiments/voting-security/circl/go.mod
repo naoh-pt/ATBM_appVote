@@ -1,0 +1,5 @@
+module secure-vote-poc/circl
+
+go 1.26
+
+require github.com/cloudflare/circl v1.6.5

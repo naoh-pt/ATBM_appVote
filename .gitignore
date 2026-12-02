@@ -1,0 +1,8 @@
+/.m1-runtime/
+/.poc-runtime/
+/experiments/voting-security/rust/target/
+/android/.gradle/
+/android/.kotlin/
+/android/local.properties
+/android/**/build/
+/android/app/src/debug/res/raw/m1_ca.pem

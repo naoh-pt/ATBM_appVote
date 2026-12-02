@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="595" viewBox="0 0 1200 595" role="img"><title>Vai trò và nghiệp vụ</title><desc>Quyền do máy chủ kiểm theo vai trò và cuộc. Đường nối biểu thị quyền tham gia.</desc>
+<rect x="0" y="0" width="1200" height="595" rx="0" fill="#ffffff" stroke="#ffffff" />
+<rect x="0" y="0" width="1200" height="87" rx="0" fill="#153f51" stroke="#153f51" />
+<text x="25" y="38" font-family="Arial, sans-serif" font-size="27" text-anchor="start" font-weight="bold" fill="white">D1   Vai trò và nghiệp vụ</text>
+<text x="25" y="68" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#dfedee">Quyền do máy chủ kiểm theo vai trò và cuộc. Đường nối biểu thị quyền tham gia.</text>
+<rect x="25" y="121" width="227" height="49" rx="9" fill="#eff6f6" stroke="#9db6bf" />
+<text x="39" y="148" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#183443">Cử tri</text>
+<rect x="25" y="221" width="227" height="49" rx="9" fill="#eff6f6" stroke="#9db6bf" />
+<text x="39" y="248" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#183443">Cán bộ đăng ký</text>
+<rect x="25" y="326" width="227" height="49" rx="9" fill="#eff6f6" stroke="#9db6bf" />
+<text x="39" y="353" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#183443">Quản trị cuộc</text>
+<rect x="25" y="426" width="227" height="49" rx="9" fill="#eff6f6" stroke="#9db6bf" />
+<text x="39" y="453" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#183443">Người kiểm phiếu</text>
+<rect x="25" y="521" width="227" height="49" rx="9" fill="#eff6f6" stroke="#9db6bf" />
+<text x="39" y="548" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#183443">Kiểm toán viên</text>
+<ellipse cx="590" cy="145" rx="196" ry="32" fill="#e7f4ef" stroke="#66998c"/>
+<text x="590" y="151" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#183443">UC01–03 · Hồ sơ, máy, phiên</text>
+<ellipse cx="590" cy="225" rx="196" ry="32" fill="#e7f4ef" stroke="#66998c"/>
+<text x="590" y="231" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#183443">UC05 · Duyệt tư cách</text>
+<ellipse cx="590" cy="305" rx="196" ry="32" fill="#e7f4ef" stroke="#66998c"/>
+<text x="590" y="311" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#183443">UC06 · Xin cấp quyền</text>
+<ellipse cx="590" cy="385" rx="196" ry="32" fill="#e7f4ef" stroke="#66998c"/>
+<text x="590" y="391" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#183443">UC07 · Nộp gói ẩn danh</text>
+<ellipse cx="590" cy="465" rx="196" ry="32" fill="#e7f4ef" stroke="#66998c"/>
+<text x="590" y="471" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#183443">UC04/08 · Quản lý và đóng</text>
+<ellipse cx="590" cy="545" rx="196" ry="32" fill="#e7f4ef" stroke="#66998c"/>
+<text x="590" y="551" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#183443">UC09 · Kiểm và công bố</text>
+<line x1="252" y1="145" x2="394" y2="145" stroke="#547785" stroke-width="2" />
+<line x1="252" y1="145" x2="394" y2="305" stroke="#547785" stroke-width="2" />
+<line x1="252" y1="145" x2="394" y2="385" stroke="#547785" stroke-width="2" />
+<line x1="252" y1="245" x2="394" y2="145" stroke="#547785" stroke-width="2" />
+<line x1="252" y1="245" x2="394" y2="225" stroke="#547785" stroke-width="2" />
+<line x1="252" y1="350" x2="394" y2="465" stroke="#547785" stroke-width="2" />
+<line x1="252" y1="350" x2="394" y2="545" stroke="#547785" stroke-width="2" />
+<line x1="252" y1="450" x2="394" y2="545" stroke="#547785" stroke-width="2" />
+<line x1="252" y1="545" x2="300" y2="577" stroke="#547785" stroke-width="2" />
+<line x1="300" y1="577" x2="1000" y2="577" stroke="#547785" stroke-width="2" />
+<line x1="1000" y1="577" x2="1000" y2="520" stroke="#547785" stroke-width="2" />
+<ellipse cx="1000" cy="487" rx="167" ry="32" fill="#e7f4ef" stroke="#66998c"/>
+<text x="1000" y="493" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#183443">UC10 · Kiểm tra log</text>
+<rect x="824" y="119" width="348" height="149" rx="9" fill="#eff6f6" stroke="#9db6bf" />
+<text x="838" y="146" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#183443">Phân nhiệm</text>
+<text x="838" y="173" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Cán bộ ghi danh, duyệt máy.</text>
+<text x="838" y="197" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Quản trị đóng và công bố.</text>
+<text x="838" y="221" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Người kiểm giữ khóa ngoại tuyến.</text>
+<text x="838" y="245" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Kiểm toán viên chỉ đọc.</text>
+<rect x="824" y="298" width="348" height="113" rx="9" fill="#eff6f6" stroke="#9db6bf" />
+<text x="838" y="325" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#183443">Tại UC07</text>
+<text x="838" y="352" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Cử tri dùng gói đã cấp.</text>
+<text x="838" y="376" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#183443">Hòm chỉ kiểm quyền trong gói.</text>
+</svg>
